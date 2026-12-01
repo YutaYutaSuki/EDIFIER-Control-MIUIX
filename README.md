@@ -73,3 +73,12 @@ release 版开启了 R8 压缩、优化、混淆和资源缩减。排查闪退�
 ## 第三方代码
 
 `glass/` 目录改自 [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix) v0.9.4 示例（Apache-2.0，见 `LICENSE-miuix-example.txt`），其中部分改编自 [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)（Apache-2.0）。
+
+## Functions to be implemented
+
+1.官方app的耳机操控设置
+2.LDAC相关设置
+3.压感灵敏度设置
+4.耳机提示音设置
+5.手动关机&定时关机
+6.佩戴检测功能
