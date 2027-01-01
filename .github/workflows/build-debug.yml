@@ -31,3 +31,4 @@ jobs:
           name: LolliControl-debug
           path: ${{ env.PROJECT_DIR }}/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+          retention-days: 3
